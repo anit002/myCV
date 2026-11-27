@@ -248,6 +248,10 @@ projects:
     intro: >
       
     assignments:
+
+      - title: CRYPTO WINTER SCHOOL 
+        link: "https://crypto-winter-school.github.io/cws26/"
+        tagline: "Crypto Winter School 2026, November 30 - December 4, 2026"
     
       - title: KOLKATA CRYPTO DAY II
         link: "https://sites.google.com/view/kolkata-crypto-day-2/home"
